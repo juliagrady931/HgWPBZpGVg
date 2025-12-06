@@ -1,0 +1,16 @@
+import random
+
+def random_number():
+    return random.randint(1, 100)
+
+numbers = [random_number() for _ in range(10)]
+print(numbers)
+
+max_num = max(numbers)
+print("Max number: ", max_num)
+
+min_num = min(numbers)
+print("Min number: ", min_num)
+
+average = sum(numbers) / len(numbers)
+print("Average: ", average)
